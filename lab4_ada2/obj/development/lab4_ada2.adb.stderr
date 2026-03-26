@@ -1,0 +1,5 @@
+lab4_ada2.adb:4:11: warning: file name does not match unit name, should be "dinner_philosophers_waiter.adb" [enabled by default]
+lab4_ada2.adb:10:80: (style) this line is too long: 84 [-gnatyM]
+lab4_ada2.adb:17:26: (style) "in" should be omitted [-gnatyI]
+lab4_ada2.adb:34:80: (style) this line is too long: 81 [-gnatyM]
+lab4_ada2.adb:42:80: (style) this line is too long: 87 [-gnatyM]

@@ -1,0 +1,23 @@
+[GENERATED OBJECT FILE]
+b__lab4_ada2.o
+[PROJECT FILES]
+C:\Users\Oleh\lab4_ada2\lab4_ada2.gpr
+20260326194326 8fce27eb8683a287d91a98ec6f22e4af
+C:\Users\Oleh\lab4_ada2\config\lab4_ada2_config.gpr
+20260326194326 fc4706380ed88439017f01163068bb05
+[BOUND OBJECT FILES]
+C:\Users\Oleh\lab4_ada2\obj\development\lab4_ada2.o
+[GENERATED SOURCE FILES]
+b__lab4_ada2.ads
+b__lab4_ada2.adb
+b__lab4_ada2.ali
+[RESULTING OPTIONS]
+-LC:\Users\Oleh\lab4_ada2\obj\development\
+-LC:\Users\Oleh\lab4_ada2\obj\development\
+-LC:/users/oleh/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/
+-static
+C:/users/oleh/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/libgnarl.a
+C:/users/oleh/appdata/local/alire/cache/toolchains/gnat_native_15.2.1_346e2e00/lib/gcc/x86_64-w64-mingw32/15.2.0/adalib/libgnat.a
+-Xlinker
+--stack=0x800000,0x1000
+-mthreads
